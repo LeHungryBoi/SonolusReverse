@@ -1,12 +1,11 @@
-> [!WARNING]  
-> This Project is for **educational and research purposes only**. **Not affiliated with Sonolus**; using this mod may violate Sonolus' [TOS](https://sonolus.com/tos) and [EULA](https://sonolus.com/eula).  
-> **Use at your own risk.** I'm **NOT** responsible for bans or anything else that happens to you or your account.  
-> If you enjoy Sonolus, please consider supporting Sonolus by purchasing VIP or gems in-game.  
-> If you want to contact me: see [Contact Me](#contact-me)
+> [!INFO]  
+> licensed under the **GNU General Public License v3.0**.
+> This Project is for **preservation mainly; educational and research purposes secondly**. **Not affiliated with Sonolus**
+> this mod is a preservation effort since the service is not avalible anymore. Which means paid user still triggers the ad or wallpaper upsell.
 
-> [!WARNING]
-> Following a request from the Sonolus developer, certain features **have been removed** from this project.  
-> Pre-built APKs are **no longer distributed**.
+> [!INFO]
+> Following a request from the Sonolus developer, certain features **have been moved** to this fork.  
+> Pre-built APKs are **only distributed in this fork but not upstream**.
 
 # SonolusReverse
 
